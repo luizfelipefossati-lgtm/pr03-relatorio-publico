@@ -4201,3 +4201,9 @@
 2026-12-01 17:54:35  === Watchdog concluido com sucesso ===
 2026-12-01 18:04:29  === Watchdog iniciando ===
 2026-12-01 18:04:30  Pendencia detectada -> mudancas locais: 'True' | commits nao enviados: 'False' | lock: 'False' | index quebrado: 'False'
+2026-12-01 18:04:31  Commit OK: 3ff74699574b2ac4fc8ca85d7b05b52014af7711
+2026-12-01 18:04:31  Empurrando para origin/main...
+2026-12-01 18:04:34  Push OK e VERIFICADO: HEAD sincronizado com origin/main. Vercel deploya em ~1 min.
+2026-12-01 18:04:34  === Watchdog concluido com sucesso ===
+2026-12-01 18:14:29  === Watchdog iniciando ===
+2026-12-01 18:14:30  Pendencia detectada -> mudancas locais: 'True' | commits nao enviados: 'False' | lock: 'False' | index quebrado: 'False'
