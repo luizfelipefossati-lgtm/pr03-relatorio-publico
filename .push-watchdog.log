@@ -6173,3 +6173,9 @@
 2026-12-09 11:34:30  ERRO: push falhou (exit 128): fatal: unable to access 'https://github.com/luizfelipefossati-lgtm/pr03-relatorio-publico.git/': Could not resolve host: github.com
 2026-12-09 11:52:42  === Watchdog iniciando ===
 2026-12-09 11:52:44  Pendencia detectada -> mudancas locais: 'True' | commits nao enviados: 'True' | lock: 'False' | index quebrado: 'False'
+2026-12-09 11:52:44  Commit OK: 2bb76b5d5134f90f2eee72f4f30af469d79e3d02
+2026-12-09 11:52:44  Empurrando para origin/main...
+2026-12-09 11:52:48  Push OK e VERIFICADO: HEAD sincronizado com origin/main. Vercel deploya em ~1 min.
+2026-12-09 11:52:48  === Watchdog concluido com sucesso ===
+2026-12-09 11:54:29  === Watchdog iniciando ===
+2026-12-09 11:54:30  Pendencia detectada -> mudancas locais: 'True' | commits nao enviados: 'False' | lock: 'False' | index quebrado: 'False'
