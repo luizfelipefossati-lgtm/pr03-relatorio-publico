@@ -8476,3 +8476,8 @@
 2026-12-21 15:54:37  === Watchdog concluido com sucesso ===
 2026-12-21 19:45:11  === Watchdog iniciando ===
 2026-12-21 19:45:11  Pendencia detectada -> mudancas locais: 'True' | commits nao enviados: 'False' | lock: 'False' | index quebrado: 'False'
+2026-12-21 19:45:12  Commit OK: 2dc8b6478c9862267e42fe6b1526d067b0eaee51
+2026-12-21 19:45:12  Empurrando para origin/main...
+2026-12-21 19:45:12  ERRO: push falhou (exit 128): fatal: unable to access 'https://github.com/luizfelipefossati-lgtm/pr03-relatorio-publico.git/': Could not resolve host: github.com
+2026-12-22 09:07:21  === Watchdog iniciando ===
+2026-12-22 09:07:23  Pendencia detectada -> mudancas locais: 'True' | commits nao enviados: 'True' | lock: 'False' | index quebrado: 'False'
